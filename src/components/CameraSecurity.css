@@ -1,0 +1,356 @@
+/* Security Header */
+.security-header {
+    background: linear-gradient(90deg, #28a745, #20c997);
+    color: white;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    border-radius: 8px 8px 0 0;
+}
+
+.security-header.insecure {
+    background: linear-gradient(90deg, #dc3545, #c82333);
+}
+
+.security-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.security-icon {
+    font-size: 14px;
+}
+
+.security-icon.secure {
+    color: #fff;
+}
+
+.security-icon.insecure {
+    color: #ffc107;
+    animation: pulse 2s infinite;
+}
+
+.security-text {
+    font-weight: 600;
+}
+
+.security-badge {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.security-badge.warning {
+    background: rgba(255, 193, 7, 0.3);
+    color: #fff;
+}
+
+/* Permission Panel */
+.permission-panel {
+    background: #f8f9fa;
+    border: 2px dashed #dee2e6;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 16px;
+    text-align: center;
+}
+
+.permission-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.permission-icon {
+    font-size: 48px;
+    color: #6c757d;
+}
+
+.permission-text h4 {
+    margin: 0 0 8px 0;
+    color: #495057;
+}
+
+.permission-text p {
+    margin: 0;
+    color: #6c757d;
+    line-height: 1.5;
+    max-width: 400px;
+}
+
+.permission-request-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.permission-request-btn:hover:not(:disabled) {
+    background: #0056b3;
+    transform: translateY(-2px);
+}
+
+.permission-request-btn:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Camera Selector */
+.camera-selector {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 10;
+}
+
+.camera-select {
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    min-width: 180px;
+}
+
+.camera-select:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+.camera-select option {
+    background: #333;
+    color: white;
+}
+
+/* Video Stream Security Classes */
+.secure-stream {
+    border: 3px solid #28a745;
+    border-radius: 8px;
+}
+
+.insecure-stream {
+    border: 3px solid #dc3545;
+    border-radius: 8px;
+    filter: sepia(0.1);
+}
+
+/* Camera Error */
+.camera-error {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    background: rgba(220, 53, 69, 0.9);
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    backdrop-filter: blur(10px);
+    animation: slideUp 0.3s ease-out;
+}
+
+.camera-error svg {
+    flex-shrink: 0;
+}
+
+.upload-fallback-btn {
+    margin-top: 12px;
+    background: rgba(0, 0, 0, 0.05);
+    color: #495057;
+    border: 1px solid #dee2e6;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.upload-fallback-btn:hover {
+    background: rgba(0, 0, 0, 0.1);
+    border-color: #adb5bd;
+}
+
+.error-upload-btn {
+    margin-left: auto;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.error-upload-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+
+/* Permission Help Modal */
+.permission-help {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    backdrop-filter: blur(5px);
+}
+
+.help-content {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 500px;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.help-content h4 {
+    margin: 0 0 16px 0;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.help-content ul {
+    margin: 0 0 20px 0;
+    padding-left: 20px;
+}
+
+.help-content li {
+    margin-bottom: 8px;
+    line-height: 1.4;
+    color: #555;
+}
+
+.help-content button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.help-content button:hover {
+    background: #0056b3;
+}
+
+/* Animations */
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .permission-panel {
+        margin: 8px;
+        padding: 16px;
+    }
+
+    .permission-text {
+        font-size: 14px;
+    }
+
+    .camera-selector {
+        top: 8px;
+        right: 8px;
+    }
+
+    .camera-select {
+        min-width: 140px;
+        font-size: 11px;
+    }
+
+    .camera-error {
+        bottom: 8px;
+        left: 8px;
+        right: 8px;
+        font-size: 13px;
+    }
+
+    .help-content {
+        margin: 16px;
+        padding: 20px;
+    }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+    .permission-panel {
+        background: #2d3748;
+        border-color: #4a5568;
+    }
+
+    .permission-text h4 {
+        color: #e2e8f0;
+    }
+
+    .permission-text p {
+        color: #cbd5e0;
+    }
+
+    .help-content {
+        background: #2d3748;
+        color: #e2e8f0;
+    }
+
+    .help-content h4 {
+        color: #e2e8f0;
+    }
+
+    .help-content li {
+        color: #cbd5e0;
+    }
+}

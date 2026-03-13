@@ -1,0 +1,358 @@
+.connection-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: grab;
+    user-select: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    position: relative;
+    overflow: visible;
+    /* Ensure it's always on top but below modals */
+    z-index: 1000;
+    /* Make it non-interactive for other elements */
+    pointer-events: auto;
+}
+
+.connection-icon.minimized {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.connection-icon.dragging {
+    cursor: grabbing;
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    transition: none;
+    /* Ensure it stays on top while dragging */
+    z-index: 9999 !important;
+    /* Prevent text selection and other interactions during drag */
+    pointer-events: auto;
+}
+
+.connection-icon.connected {
+    border-color: rgba(76, 175, 80, 0.3);
+    background: rgba(76, 175, 80, 0.05);
+}
+
+.connection-icon.connected .wifi-icon {
+    color: #4CAF50;
+    animation: pulse-connected 2s infinite;
+}
+
+.connection-icon.disconnected {
+    border-color: rgba(244, 67, 54, 0.3);
+    background: rgba(244, 67, 54, 0.05);
+}
+
+.connection-icon.disconnected .wifi-icon {
+    color: #f44336;
+    opacity: 0.6;
+    animation: pulse-disconnected 2s infinite;
+}
+
+.wifi-icon {
+    transition: all 0.3s ease;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.wifi-icon.minimized {
+    font-size: 20px !important;
+}
+
+.status-text {
+    font-size: 10px;
+    font-weight: 600;
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.connection-icon.connected .status-text {
+    color: #4CAF50;
+}
+
+.connection-icon.disconnected .status-text {
+    color: #f44336;
+}
+
+.status-indicator {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    animation: blink 2s infinite;
+}
+
+.connection-icon.connected .status-indicator {
+    background: #4CAF50;
+}
+
+.connection-icon.disconnected .status-indicator {
+    background: #f44336;
+    animation: none;
+}
+
+/* Animations */
+@keyframes pulse-connected {
+    0% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.8;
+        transform: scale(1.05);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes pulse-disconnected {
+    0% {
+        opacity: 0.4;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+
+    100% {
+        opacity: 0.4;
+    }
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+}
+
+/* Hover effects */
+.connection-icon:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+}
+
+.connection-icon.minimized:hover {
+    transform: scale(1.1);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .connection-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .connection-icon.minimized {
+        width: 35px;
+        height: 35px;
+    }
+
+    .status-text {
+        font-size: 9px;
+        margin-top: 2px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .connection-icon {
+        background: rgba(30, 30, 30, 0.9);
+        border-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .connection-icon.connected {
+        border-color: rgba(76, 175, 80, 0.3);
+        background: rgba(76, 175, 80, 0.1);
+    }
+
+    .connection-icon.disconnected {
+        border-color: rgba(244, 67, 54, 0.3);
+        background: rgba(244, 67, 54, 0.1);
+    }
+
+    .status-text {
+        color: #fff !important;
+    }
+}
+
+/* Focus styles for accessibility */
+.connection-icon:focus {
+    outline: 2px solid #0078d4;
+    outline-offset: 2px;
+}
+
+/* Prevent text selection during drag but allow icon interactions */
+.connection-icon * {
+    pointer-events: none;
+}
+
+/* Special case for dragging - allow interaction on the icon itself */
+.connection-icon.dragging {
+    pointer-events: auto !important;
+}
+
+/* Network Tooltip Styles */
+.network-tooltip {
+    position: absolute;
+    bottom: calc(100% + 15px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 220px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    z-index: 10001;
+    animation: tooltip-appear 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    pointer-events: none;
+}
+
+@keyframes tooltip-appear {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(10px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0) scale(1);
+    }
+}
+
+.tooltip-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 8px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding-bottom: 6px;
+}
+
+.tooltip-body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+}
+
+.info-label {
+    color: #666;
+    font-weight: 500;
+}
+
+.info-value {
+    color: #222;
+    font-weight: 600;
+}
+
+.info-value.online {
+    color: #4CAF50;
+}
+
+.info-value.offline {
+    color: #F44336;
+}
+
+/* Dark mode adjustment for tooltip */
+@media (prefers-color-scheme: dark) {
+    .network-tooltip {
+        background: rgba(30, 30, 30, 0.85);
+        border-color: rgba(255, 255, 255, 0.1);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    }
+
+    .tooltip-header {
+        color: #eee;
+        border-bottom-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .info-label {
+        color: #aaa;
+    }
+
+    .info-value {
+        color: #fff;
+    }
+}
+
+/* Tooltip arrow */
+.network-tooltip::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 8px;
+    border-style: solid;
+    border-color: rgba(255, 255, 255, 0.85) transparent transparent transparent;
+}
+
+@media (prefers-color-scheme: dark) {
+    .network-tooltip::after {
+        border-top-color: rgba(30, 30, 30, 0.85);
+    }
+}
+
+/* Tooltip positioned below icon */
+.network-tooltip.below {
+    bottom: auto;
+    top: calc(100% + 15px);
+    animation: tooltip-appear-below 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes tooltip-appear-below {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-10px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0) scale(1);
+    }
+}
+
+.network-tooltip.below::after {
+    top: auto;
+    bottom: 100%;
+    border-color: transparent transparent rgba(255, 255, 255, 0.85) transparent;
+}
+
+@media (prefers-color-scheme: dark) {
+    .network-tooltip.below::after {
+        border-bottom-color: rgba(30, 30, 30, 0.85);
+        border-top-color: transparent;
+    }
+}

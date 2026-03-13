@@ -1,0 +1,18 @@
+[
+  {
+    "id": "c744b47c-4631-46d1-9017-190166e1c65e",
+    "senderId": "69760b28-8f39-4855-945f-7cdb1c3208ca",
+    "senderName": "Daniel",
+    "message": "Hola",
+    "room": "Random",
+    "timestamp": "2025-11-30T16:45:38.553Z"
+  },
+  {
+    "id": "7f5d699f-6d87-49aa-b264-a556ade8f94b",
+    "senderId": "afe28b65-4565-438c-a505-da5974572359",
+    "senderName": "dANI",
+    "message": "sd",
+    "room": "Random",
+    "timestamp": "2026-01-16T04:58:58.519Z"
+  }
+]

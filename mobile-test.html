@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Chat Test</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+        }
+        .mobile-frame {
+            width: 375px;
+            height: 667px;
+            margin: 0 auto;
+            border: 2px solid #333;
+            border-radius: 20px;
+            overflow: hidden;
+            background: white;
+            position: relative;
+        }
+        .iframe-container {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .instructions {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="instructions">
+        <h2>Mobile Chat Interface Test</h2>
+        <p>This simulates an iPhone-sized viewport. Open http://localhost:5174 below to test the chat bubbles.</p>
+    </div>
+    
+    <div class="mobile-frame">
+        <iframe src="http://localhost:5174" class="iframe-container"></iframe>
+    </div>
+</body>
+</html>

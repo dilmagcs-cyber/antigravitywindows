@@ -1,0 +1,29 @@
+{
+    "speeds": {
+        "airplane": 10,
+        "boat": 5,
+        "car": 8
+    },
+    "quantities": {
+        "gold": 1000,
+        "silver": 5000,
+        "diamond": 200
+    },
+    "ranges": {
+        "vision": 500,
+        "attack": 150,
+        "resourceGather": 300
+    },
+    "coins": {
+        "copper": 1,
+        "silver": 5,
+        "gold": 10,
+        "platinum": 20
+    },
+    "buildingValues": {
+        "house": 100,
+        "farm": 250,
+        "factory": 500,
+        "tower": 750
+    }
+}

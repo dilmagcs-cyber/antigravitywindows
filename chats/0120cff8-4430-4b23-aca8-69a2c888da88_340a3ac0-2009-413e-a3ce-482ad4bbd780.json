@@ -1,0 +1,34 @@
+[
+  {
+    "id": "7c29b293-e8d6-4d7c-8036-4bcd77502139",
+    "senderId": "340a3ac0-2009-413e-a3ce-482ad4bbd780",
+    "senderName": "DiegoS",
+    "message": "dht",
+    "room": "0120cff8-4430-4b23-aca8-69a2c888da88_340a3ac0-2009-413e-a3ce-482ad4bbd780",
+    "timestamp": "2026-02-07T05:08:41.301Z"
+  },
+  {
+    "id": "d1a55f03-410a-47b9-a39a-0a4abdaef337",
+    "senderId": "0120cff8-4430-4b23-aca8-69a2c888da88",
+    "senderName": "DU",
+    "message": "oplk",
+    "room": "0120cff8-4430-4b23-aca8-69a2c888da88_340a3ac0-2009-413e-a3ce-482ad4bbd780",
+    "timestamp": "2026-02-07T05:08:56.471Z"
+  },
+  {
+    "id": "b92b66fe-938d-4ce4-b4bf-2912bea347a9",
+    "senderId": "0120cff8-4430-4b23-aca8-69a2c888da88",
+    "senderName": "DU",
+    "message": "kjbgkb",
+    "room": "0120cff8-4430-4b23-aca8-69a2c888da88_340a3ac0-2009-413e-a3ce-482ad4bbd780",
+    "timestamp": "2026-02-07T05:08:58.455Z"
+  },
+  {
+    "id": "d9e3372a-c459-4c52-bcbf-620b08431739",
+    "senderId": "0120cff8-4430-4b23-aca8-69a2c888da88",
+    "senderName": "DU",
+    "message": "lhouih",
+    "room": "0120cff8-4430-4b23-aca8-69a2c888da88_340a3ac0-2009-413e-a3ce-482ad4bbd780",
+    "timestamp": "2026-02-07T05:09:03.032Z"
+  }
+]

@@ -1,0 +1,367 @@
+.browser-search-window .window-content {
+    background-color: #202124;
+    color: #e8eaed;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    overflow-y: auto;
+}
+
+/* Home State (Centered) */
+.browser-home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    animation: fadeIn 0.4s ease-out;
+}
+
+.browser-logo {
+    font-size: 5rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    letter-spacing: -2px;
+}
+
+.browser-logo span:nth-child(1) {
+    color: #4285F4;
+}
+
+.browser-logo span:nth-child(2) {
+    color: #EA4335;
+}
+
+.browser-logo span:nth-child(3) {
+    color: #FBBC05;
+}
+
+.browser-logo span:nth-child(4) {
+    color: #4285F4;
+}
+
+.browser-logo span:nth-child(5) {
+    color: #34A853;
+}
+
+.browser-logo span:nth-child(6) {
+    color: #EA4335;
+}
+
+.browser-search-wrapper {
+    position: relative;
+    width: 80%;
+    max-width: 584px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.browser-search-box {
+    display: flex;
+    align-items: center;
+    background: #303134;
+    border: 1px solid #5f6368;
+    border-radius: 24px;
+    padding: 0 16px;
+    width: 100%;
+    height: 44px;
+    transition: all 0.2s ease;
+    z-index: 3;
+}
+
+.browser-search-wrapper.showing-suggestions .browser-search-box {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom: 1px solid transparent;
+}
+
+.browser-search-box:hover,
+.browser-search-box:focus-within {
+    background: #404144;
+    box-shadow: 0 1px 6px rgba(32, 33, 36, .28);
+    border-color: rgba(223, 225, 229, 0);
+}
+
+.browser-suggestions {
+    position: absolute;
+    top: 44px;
+    left: 0;
+    width: 100%;
+    background: #303134;
+    border: 1px solid #5f6368;
+    border-top: none;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+    box-shadow: 0 4px 6px rgba(32, 33, 36, .28);
+    z-index: 2;
+    padding-bottom: 12px;
+}
+
+.browser-suggestion-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    cursor: pointer;
+    color: #e8eaed;
+}
+
+.browser-suggestion-item:hover {
+    background: #404144;
+}
+
+.browser-suggestion-icon {
+    color: #9aa0a6;
+    margin-right: 12px;
+    font-size: 14px;
+}
+
+.browser-search-icon {
+    color: #9aa0a6;
+    margin-right: 12px;
+}
+
+.browser-search-input {
+    background: transparent;
+    border: none;
+    color: #e8eaed;
+    flex-grow: 1;
+    font-size: 16px;
+    height: 100%;
+    outline: none;
+}
+
+.browser-buttons {
+    margin-top: 2rem;
+    display: flex;
+    gap: 12px;
+}
+
+.browser-btn {
+    background-color: #303134;
+    border: 1px solid #303134;
+    border-radius: 4px;
+    color: #e8eaed;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 0 16px;
+    height: 36px;
+    line-height: 27px;
+    text-align: center;
+}
+
+.browser-btn:hover {
+    background-color: #404144;
+    border: 1px solid #5f6368;
+}
+
+/* Results State (Top aligned) */
+.browser-results-view {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.browser-top-bar {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #5f6368;
+    background: #202124;
+    gap: 30px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.browser-top-logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.browser-top-logo span:nth-child(1) {
+    color: #4285F4;
+}
+
+.browser-top-logo span:nth-child(2) {
+    color: #EA4335;
+}
+
+.browser-top-logo span:nth-child(3) {
+    color: #FBBC05;
+}
+
+.browser-top-logo span:nth-child(4) {
+    color: #4285F4;
+}
+
+.browser-top-logo span:nth-child(5) {
+    color: #34A853;
+}
+
+.browser-top-logo span:nth-child(6) {
+    color: #EA4335;
+}
+
+.browser-search-box-small {
+    display: flex;
+    align-items: center;
+    background: #303134;
+    border: 1px solid transparent;
+    border-radius: 24px;
+    padding: 0 16px;
+    width: 100%;
+    max-width: 692px;
+    height: 44px;
+}
+
+.browser-search-box-small:hover,
+.browser-search-box-small:focus-within {
+    background: #404144;
+    box-shadow: 0 1px 6px rgba(32, 33, 36, .28);
+}
+
+.browser-results-container {
+    padding: 20px 0 40px 150px;
+    flex-grow: 1;
+}
+
+@media (max-width: 768px) {
+    .browser-results-container {
+        padding: 20px;
+    }
+}
+
+.browser-results-stats {
+    color: #9aa0a6;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.browser-result-item {
+    margin-bottom: 28px;
+    max-width: 652px;
+    animation: slideUp 0.3s ease-out backwards;
+}
+
+.browser-result-item:nth-child(1) {
+    animation-delay: 0.05s;
+}
+
+.browser-result-item:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.browser-result-item:nth-child(3) {
+    animation-delay: 0.15s;
+}
+
+.browser-result-item:nth-child(4) {
+    animation-delay: 0.2s;
+}
+
+.browser-result-item:nth-child(5) {
+    animation-delay: 0.25s;
+}
+
+.browser-result-item:nth-child(6) {
+    animation-delay: 0.3s;
+}
+
+.browser-result-path {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #bdc1c6;
+    margin-bottom: 4px;
+}
+
+.browser-result-path-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.browser-result-title {
+    color: #8ab4f8;
+    font-size: 20px;
+    line-height: 1.3;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.browser-result-title:hover {
+    text-decoration: underline;
+}
+
+.browser-result-snippet {
+    color: #bdc1c6;
+    font-size: 14px;
+    line-height: 1.58;
+    margin-top: 4px;
+}
+
+.browser-search-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    color: #9aa0a6;
+    font-size: 16px;
+    gap: 10px;
+}
+
+.browser-search-spinner {
+    width: 24px;
+    height: 24px;
+    border: 3px solid rgba(255, 255, 255, 0.1);
+    border-top-color: #4285F4;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.browser-result-thumbnail {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 4px;
+    background: #303134;
+}
+
+.browser-result-icon {
+    font-size: 24px;
+    color: #9aa0a6;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(15px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}

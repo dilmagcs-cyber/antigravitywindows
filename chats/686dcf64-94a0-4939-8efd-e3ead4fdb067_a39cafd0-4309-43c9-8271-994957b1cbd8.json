@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a93412bf-83d1-4af1-8467-144388ba8d2e",
+    "senderId": "a39cafd0-4309-43c9-8271-994957b1cbd8",
+    "senderName": "Die",
+    "message": "Djhe",
+    "room": "686dcf64-94a0-4939-8efd-e3ead4fdb067_a39cafd0-4309-43c9-8271-994957b1cbd8",
+    "timestamp": "2026-02-21T04:15:08.472Z"
+  },
+  {
+    "id": "af3c04fd-2a25-4610-9bab-75b05b24ad1f",
+    "senderId": "a39cafd0-4309-43c9-8271-994957b1cbd8",
+    "senderName": "Die",
+    "message": "Hola",
+    "room": "686dcf64-94a0-4939-8efd-e3ead4fdb067_a39cafd0-4309-43c9-8271-994957b1cbd8",
+    "timestamp": "2026-02-21T04:15:24.972Z"
+  },
+  {
+    "id": "30d3061e-8c40-4ca5-a9c1-f59f54a74912",
+    "senderId": "a39cafd0-4309-43c9-8271-994957b1cbd8",
+    "senderName": "Die",
+    "message": "Que hace",
+    "room": "686dcf64-94a0-4939-8efd-e3ead4fdb067_a39cafd0-4309-43c9-8271-994957b1cbd8",
+    "timestamp": "2026-02-21T04:15:28.665Z"
+  }
+]

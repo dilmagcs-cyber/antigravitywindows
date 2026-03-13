@@ -1,0 +1,155 @@
+.notification-center-window .window-content {
+    background: rgba(18, 18, 18, 0.95);
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+}
+
+.notification-center-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Toolbar */
+.window-toolbar {
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.2);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.toolbar-btn {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #ccc;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.toolbar-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.log-status {
+    font-size: 11px;
+    color: #666;
+}
+
+/* Log List */
+.log-container {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px;
+}
+
+.log-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.log-entry {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    gap: 12px;
+    transition: transform 0.2s;
+}
+
+.log-entry:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.log-entry.unread {
+    border-left: 3px solid #0078d4;
+    background: rgba(0, 120, 212, 0.05);
+}
+
+.log-icon-wrapper {
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.log-icon.upload {
+    color: #2ecc71;
+}
+
+.log-icon.folder {
+    color: #f1c40f;
+}
+
+.log-icon.delete {
+    color: #e74c3c;
+}
+
+.log-icon.copy {
+    color: #3498db;
+}
+
+.log-icon.move {
+    color: #9b59b6;
+}
+
+.log-body {
+    flex: 1;
+}
+
+.log-message {
+    font-size: 13px;
+    margin-bottom: 4px;
+    font-weight: 500;
+}
+
+.log-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #666;
+}
+
+.empty-log {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #444;
+}
+
+.empty-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+    opacity: 0.3;
+}
+
+/* Scrollbar */
+.log-container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.log-container::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.log-container::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+}
+
+.log-container::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.2);
+}

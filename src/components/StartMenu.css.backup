@@ -1,0 +1,260 @@
+.start-menu {
+    position: fixed;
+    bottom: 60px;
+    /* Above taskbar */
+    left: 50%;
+    transform: translateX(-50%) translateY(100%);
+    /* Start hidden below */
+    width: 640px;
+    height: 700px;
+    background-color: var(--start-menu-bg);
+    backdrop-filter: blur(20px) saturate(125%);
+    border: var(--glass-border);
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    padding: 24px 0 0 0;
+    transition: transform 0.3s cubic-bezier(0.1, 0.9, 0.2, 1), opacity 0.3s ease;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 999;
+}
+
+.start-menu.open {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+    pointer-events: all;
+}
+
+.search-bar-container {
+    padding: 0 24px 24px 24px;
+}
+
+.search-bar {
+    background-color: #fff;
+    border-radius: 4px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    border-bottom: 2px solid #0078d4;
+    /* Accent color */
+}
+
+.search-icon {
+    color: #666;
+    margin-right: 10px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    background: transparent;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 34px 10px 34px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+.all-apps-btn,
+.more-btn {
+    background: none;
+    border: none;
+    font-size: 12px;
+    color: #333;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.all-apps-btn:hover,
+.more-btn:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.pinned-section {
+    flex: 1;
+    padding-bottom: 20px;
+}
+
+.pinned-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    padding: 0 24px;
+}
+
+.pinned-app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: default;
+}
+
+.pinned-app:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.app-icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.app-icon-placeholder {
+    width: 100%;
+    height: 100%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.app-icon-placeholder.blue {
+    background-color: #0078d4;
+}
+
+.app-icon-placeholder.green {
+    background-color: #107c41;
+}
+
+.app-icon-placeholder.orange {
+    background-color: #d83b01;
+}
+
+.app-icon-placeholder.red {
+    background-color: #e81123;
+}
+
+.app-name {
+    font-size: 12px;
+    text-align: center;
+    color: #333;
+}
+
+.pagination-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #ccc;
+}
+
+.dot.active {
+    background-color: #333;
+}
+
+.recommended-section {
+    padding-bottom: 20px;
+}
+
+.recommended-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 0 34px;
+}
+
+.recommended-item {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    border-radius: 4px;
+    cursor: default;
+}
+
+.recommended-item:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.rec-icon-container {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 12px;
+}
+
+.rec-icon {
+    font-size: 20px;
+    color: #666;
+}
+
+.rec-icon.green {
+    color: #107c41;
+}
+
+.rec-icon.blue {
+    color: #0078d4;
+}
+
+.rec-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.rec-name {
+    font-size: 13px;
+    font-weight: 500;
+    color: #333;
+}
+
+.rec-time {
+    font-size: 11px;
+    color: #666;
+}
+
+.start-footer {
+    height: 64px;
+    background-color: rgba(0, 0, 0, 0.03);
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 48px;
+    border-radius: 0 0 8px 8px;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    border-radius: 4px;
+    cursor: default;
+}
+
+.user-profile:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.user-profile span {
+    font-size: 13px;
+    font-weight: 500;
+}

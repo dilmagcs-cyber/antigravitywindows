@@ -1,0 +1,58 @@
+[
+  {
+    "id": "78b9ab1f-88b2-4c7c-bd8c-8189dd648880",
+    "senderId": "29b492f7-1308-4396-972c-0c26c1462233",
+    "senderName": "dIEGO",
+    "message": "hola",
+    "room": "29b492f7-1308-4396-972c-0c26c1462233_f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "timestamp": "2026-01-16T05:07:53.363Z"
+  },
+  {
+    "id": "5722bd51-ab27-4455-9749-d54d0b148b83",
+    "senderId": "f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "senderName": "dANI",
+    "message": "diay",
+    "room": "29b492f7-1308-4396-972c-0c26c1462233_f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "timestamp": "2026-01-16T05:08:01.359Z"
+  },
+  {
+    "id": "7dca5eb6-b594-44aa-8bc6-897bb4479d82",
+    "senderId": "f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "senderName": "dANI",
+    "message": "si escuho",
+    "room": "29b492f7-1308-4396-972c-0c26c1462233_f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "timestamp": "2026-01-16T05:08:08.505Z"
+  },
+  {
+    "id": "89811129-7791-406a-bd6e-f79b6c794aba",
+    "senderId": "29b492f7-1308-4396-972c-0c26c1462233",
+    "senderName": "dIEGO",
+    "message": "sdd",
+    "room": "29b492f7-1308-4396-972c-0c26c1462233_f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "timestamp": "2026-01-16T05:08:14.283Z"
+  },
+  {
+    "id": "28f81cc0-9f3d-4ca3-b3e4-5eedc6acadf9",
+    "senderId": "29b492f7-1308-4396-972c-0c26c1462233",
+    "senderName": "dIEGO",
+    "message": "a",
+    "room": "29b492f7-1308-4396-972c-0c26c1462233_f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "timestamp": "2026-01-16T05:08:17.899Z"
+  },
+  {
+    "id": "28b9366a-5cbd-482b-b4fc-d92c2157e99a",
+    "senderId": "f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "senderName": "dANI",
+    "message": "as",
+    "room": "29b492f7-1308-4396-972c-0c26c1462233_f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "timestamp": "2026-01-16T05:08:20.162Z"
+  },
+  {
+    "id": "035c483d-70e6-4205-abbc-a9a8f7ee6b19",
+    "senderId": "f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "senderName": "dANI",
+    "message": "asd",
+    "room": "29b492f7-1308-4396-972c-0c26c1462233_f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "timestamp": "2026-01-16T05:08:33.120Z"
+  }
+]

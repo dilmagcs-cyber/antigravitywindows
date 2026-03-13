@@ -1,0 +1,90 @@
+[
+  {
+    "id": "991c983f-ece3-4bdf-8a8d-b29b4f8da334",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "Hola",
+    "room": "c2bef91c-67d2-4468-93cf-f0bc6a81b863_cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "timestamp": "2026-02-21T05:18:34.234Z"
+  },
+  {
+    "id": "bc480038-8dd6-48cd-adde-fa7bf2d2e237",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "Como está?",
+    "room": "c2bef91c-67d2-4468-93cf-f0bc6a81b863_cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "timestamp": "2026-02-21T05:18:42.068Z"
+  },
+  {
+    "id": "2320fdb7-830b-4f26-8f64-e40bca66ea13",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "Dj",
+    "room": "c2bef91c-67d2-4468-93cf-f0bc6a81b863_cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "timestamp": "2026-02-21T05:18:48.957Z"
+  },
+  {
+    "id": "0155f487-82cb-436e-ac8b-618c001310c5",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "Jdjd",
+    "room": "c2bef91c-67d2-4468-93cf-f0bc6a81b863_cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "timestamp": "2026-02-21T05:18:52.497Z"
+  },
+  {
+    "id": "8c796d1f-a639-477a-812f-b42f591fd4f5",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "Jdjd",
+    "room": "c2bef91c-67d2-4468-93cf-f0bc6a81b863_cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "timestamp": "2026-02-21T05:18:57.986Z"
+  },
+  {
+    "id": "841d17ea-4fb9-41c1-813b-b5ba3af16c1f",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "Dnkdud",
+    "room": "c2bef91c-67d2-4468-93cf-f0bc6a81b863_cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "timestamp": "2026-02-21T05:19:00.983Z"
+  },
+  {
+    "id": "9a80905f-712a-4479-84f8-fc93e0cede9b",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "Jdjxjudfc",
+    "room": "c2bef91c-67d2-4468-93cf-f0bc6a81b863_cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "timestamp": "2026-02-21T05:19:04.298Z"
+  },
+  {
+    "id": "5013e843-a4d7-4a81-af25-dba08efbd83e",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "D bxu",
+    "room": "c2bef91c-67d2-4468-93cf-f0bc6a81b863_cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "timestamp": "2026-02-21T05:19:07.250Z"
+  },
+  {
+    "id": "17790014-5bc2-4cc7-8309-0f32824ca4aa",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "Bsjshs",
+    "room": "c2bef91c-67d2-4468-93cf-f0bc6a81b863_cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "timestamp": "2026-02-21T05:19:10.369Z"
+  },
+  {
+    "id": "081b3cd1-4b3c-4dab-b791-7fef77f0acaf",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "Bdbxjje",
+    "room": "c2bef91c-67d2-4468-93cf-f0bc6a81b863_cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "timestamp": "2026-02-21T05:19:16.616Z"
+  },
+  {
+    "id": "c525fe10-978f-4fc8-86e4-1ac256612dc4",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "Dbbzjjd",
+    "room": "c2bef91c-67d2-4468-93cf-f0bc6a81b863_cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "timestamp": "2026-02-21T05:19:19.734Z"
+  }
+]

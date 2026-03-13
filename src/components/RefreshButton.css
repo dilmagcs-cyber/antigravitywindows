@@ -1,0 +1,128 @@
+.refresh-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0078d4, #005a9e);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    box-shadow: 0 4px 15px rgba(0, 120, 212, 0.3);
+    z-index: 10000;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+}
+
+.refresh-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 120, 212, 0.4);
+    background: linear-gradient(135deg, #106ebe, #004578);
+}
+
+.refresh-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 10px rgba(0, 120, 212, 0.3);
+}
+
+.refresh-button.hovered {
+    width: auto;
+    padding: 0 20px;
+    border-radius: 25px;
+    gap: 10px;
+}
+
+.refresh-button.loading {
+    background: linear-gradient(135deg, #ff6b6b, #ff5252);
+    pointer-events: none;
+}
+
+.refresh-button.connected {
+    background: linear-gradient(135deg, #28a745, #20c997);
+    border-color: rgba(40, 167, 69, 0.3);
+}
+
+.refresh-button.disconnected {
+    background: linear-gradient(135deg, #dc3545, #c82333);
+    border-color: rgba(220, 53, 69, 0.3);
+}
+
+.refresh-button .spinning {
+    animation: spin 1s linear infinite;
+}
+
+.refresh-button .button-label {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.refresh-menu {
+    animation: slideUp 0.2s ease-out;
+}
+
+.menu-item {
+    transition: background-color 0.2s ease;
+}
+
+.menu-item:hover {
+    background-color: #f0f0f0 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .refresh-button {
+        width: 45px;
+        height: 45px;
+        bottom: 15px;
+        right: 15px;
+    }
+    
+    .refresh-menu {
+        bottom: 70px;
+        right: 15px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .refresh-menu {
+        background: rgba(30, 30, 30, 0.95) !important;
+    }
+    
+    .menu-item {
+        color: #fff !important;
+    }
+    
+    .menu-item:hover {
+        background-color: #404040 !important;
+    }
+}

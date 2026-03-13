@@ -1,0 +1,18 @@
+[
+  {
+    "id": "3d4563ce-e83a-40a7-8941-de8abba82f70",
+    "senderId": "d1e0b7d2-cd28-4a87-84d3-02c30f4ef20f",
+    "senderName": "Danie",
+    "message": "Vhg",
+    "room": "7551ab02-f2a7-445e-b524-191c3a8be152_d1e0b7d2-cd28-4a87-84d3-02c30f4ef20f",
+    "timestamp": "2026-02-11T23:10:07.977Z"
+  },
+  {
+    "id": "0cb87797-91db-40f4-9a6c-1d33bfd9aba8",
+    "senderId": "d1e0b7d2-cd28-4a87-84d3-02c30f4ef20f",
+    "senderName": "Danie",
+    "message": "Jgr",
+    "room": "7551ab02-f2a7-445e-b524-191c3a8be152_d1e0b7d2-cd28-4a87-84d3-02c30f4ef20f",
+    "timestamp": "2026-02-11T23:10:14.375Z"
+  }
+]

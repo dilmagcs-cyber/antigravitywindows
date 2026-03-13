@@ -1,0 +1,481 @@
+.call-overlay-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(20px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    border-radius: 12px;
+}
+
+.call-card {
+    background: #111;
+    border-radius: 32px;
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    height: auto;
+    min-height: 400px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8), 0 0 20px rgba(255, 60, 60, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    position: relative;
+    /* Target specific properties for transition to avoid resizing lag */
+    transition: width 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+        height 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+        border-radius 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+        max-width 0.5s, max-height 0.5s;
+    overflow: hidden;
+}
+
+.call-card.has-video {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    border-radius: 0;
+}
+
+/* Video Main Display Area */
+.video-main-display {
+    flex: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.video-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background: #000;
+}
+
+.remote-view-area {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.remote-video {
+    width: 100%;
+    height: 100%;
+    /* Use cover to fill the window/frame, allowing users to "play" with dimensions */
+    object-fit: cover;
+    background: #000;
+}
+
+.sharpen-filter {
+    filter: url(#sharpen);
+}
+
+/* Setup Flow Styles */
+.video-setup-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(15px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.setup-workflow-card {
+    background: rgba(30, 30, 30, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    animation: slideUpScale 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.setup-preview-container {
+    position: relative;
+    width: 240px;
+    height: 180px;
+    background: #000;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 2px solid #4facfe;
+    box-shadow: 0 0 20px rgba(79, 172, 254, 0.3);
+}
+
+.setup-preview-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.preview-label {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.setup-actions h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #4facfe;
+}
+
+.setup-actions p {
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.setup-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.video-setup-btn {
+    padding: 12px 24px;
+    border-radius: 30px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 14px;
+}
+
+.video-setup-btn.primary {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: white;
+    box-shadow: 0 8px 15px rgba(0, 120, 212, 0.3);
+}
+
+.video-setup-btn.primary.large {
+    padding: 16px 40px;
+    font-size: 16px;
+}
+
+.video-setup-btn.secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.video-setup-btn.text {
+    background: none;
+    color: #666;
+    font-size: 12px;
+}
+
+.video-setup-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.2);
+}
+
+/* PIP Video */
+.local-video-pip {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 140px;
+    height: 105px;
+    background: #000;
+    border-radius: 12px;
+    border: 2px solid rgba(79, 172, 254, 0.6);
+    overflow: hidden;
+    z-index: 100;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    animation: popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: grab;
+    transition: box-shadow 0.2s;
+    touch-action: none;
+    /* Prevent scrolling while dragging on touch */
+}
+
+.local-video-pip:active {
+    cursor: grabbing;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9);
+    border-color: #4facfe;
+}
+
+.pip-video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
+.pip-status {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: rgba(255, 60, 60, 0.8);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 8px;
+    font-weight: 700;
+}
+
+/* Call Info display (Audio mode) */
+.call-info-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 60px;
+}
+
+.call-avatar {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, #ff3c3c 0%, #ff8e8e 100%);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(255, 60, 60, 0.3);
+}
+
+.partner-name {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.call-status-text {
+    font-size: 14px;
+    color: #ff3c3c;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Footer Controls Bar */
+.call-footer-bar {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    z-index: 200;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+}
+
+.has-video .call-footer-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding-bottom: 30px;
+}
+
+.call-action-buttons {
+    display: flex;
+    gap: 24px;
+    background: rgba(30, 30, 30, 0.7);
+    padding: 10px 30px;
+    border-radius: 100px;
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.call-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 24px;
+    transition: all 0.2s;
+    color: white;
+}
+
+.call-btn.accept {
+    background-color: #107c10;
+}
+
+.call-btn.reject,
+.call-btn.hangup {
+    background-color: #d83b01;
+}
+
+.call-btn.secondary {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.call-btn.secondary.active {
+    background-color: #666;
+}
+
+.call-btn.video-toggle {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.call-btn.video-toggle.active {
+    background-color: #4facfe;
+}
+
+.call-btn:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+/* Compression Slider */
+.footer-quality-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-end;
+    /* Align right to keep layout clean */
+}
+
+.footer-quality {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid rgba(79, 172, 254, 0.3);
+}
+
+.footer-quality.secondary {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transform: scale(0.9);
+    /* Slightly smaller to indicate sub-level */
+    transform-origin: right center;
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(0.9);
+    }
+}
+
+.quality-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #4facfe;
+    text-transform: uppercase;
+}
+
+.compression-slider {
+    width: 120px;
+    height: 4px;
+    -webkit-appearance: none;
+    appearance: none;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+}
+
+.compression-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 14px;
+    height: 14px;
+    background: #4facfe;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Handshake / Step Cards */
+.video-step-card {
+    background: rgba(20, 20, 20, 0.9);
+    padding: 40px;
+    border-radius: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #4facfe;
+    max-width: 320px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+}
+
+.step-icon {
+    font-size: 48px;
+    color: #4facfe;
+    animation: pulse 2s infinite;
+}
+
+@keyframes sonar {
+    0% {
+        transform: scale(0.8);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(3);
+        opacity: 0;
+    }
+}
+
+.pulsing-circle {
+    width: 80px;
+    height: 80px;
+    border: 2px solid #4facfe;
+    border-radius: 50%;
+    animation: sonar 2s infinite;
+    position: absolute;
+}
+
+@keyframes slideUpScale {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes popIn {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

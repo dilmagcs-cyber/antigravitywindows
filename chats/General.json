@@ -1,0 +1,466 @@
+[
+  {
+    "id": "71f3bcf3-9617-44e5-ad0a-ec84b5baf807",
+    "senderId": "2718799b-d589-472f-967d-872dc24393b1",
+    "senderName": "Diego",
+    "message": "Hola",
+    "room": "General",
+    "timestamp": "2025-11-30T16:34:53.229Z"
+  },
+  {
+    "id": "2e8af436-b3d3-489d-917c-31d6d737dc1b",
+    "senderId": "bcd85bfd-eabb-43ba-869b-ac3955d3a04b",
+    "senderName": "Daniel",
+    "message": "Holaa",
+    "room": "General",
+    "timestamp": "2025-11-30T16:34:57.198Z"
+  },
+  {
+    "id": "5aafca53-575e-4520-b0f3-a3094a8a8bcf",
+    "senderId": "2718799b-d589-472f-967d-872dc24393b1",
+    "senderName": "Diego",
+    "message": "Si",
+    "room": "General",
+    "timestamp": "2025-11-30T16:40:00.657Z"
+  },
+  {
+    "id": "b9d7133f-9fab-43b8-9060-be4f829ecdcc",
+    "senderId": "2718799b-d589-472f-967d-872dc24393b1",
+    "senderName": "Diego",
+    "message": "Ssa",
+    "room": "General",
+    "timestamp": "2025-11-30T16:40:03.795Z"
+  },
+  {
+    "id": "4c3e5849-8a3e-40fb-834b-6ca53ece57bc",
+    "senderId": "bcd85bfd-eabb-43ba-869b-ac3955d3a04b",
+    "senderName": "Daniel",
+    "message": "sad",
+    "room": "General",
+    "timestamp": "2025-11-30T16:40:07.458Z"
+  },
+  {
+    "id": "076cad2a-e4a3-426e-8091-3a8326ee61ee",
+    "senderId": "0a4958a5-e5cf-43dd-90c6-5d3c75ed6d9e",
+    "senderName": "Daniel",
+    "message": "Holña",
+    "room": "General",
+    "timestamp": "2025-11-30T16:40:27.658Z"
+  },
+  {
+    "id": "c8972a4e-a462-4ef1-81d6-78af12586862",
+    "senderId": "f8b2c630-24e8-4625-b35c-872087dc19b9",
+    "senderName": "Diego",
+    "message": "Si",
+    "room": "General",
+    "timestamp": "2025-11-30T16:40:31.161Z"
+  },
+  {
+    "id": "129ff1c0-0b4a-4737-887d-5285491c9134",
+    "senderId": "6f5df964-ecc4-48f6-9893-cbc8578c5101",
+    "senderName": "sdf",
+    "message": "fgdhf",
+    "room": "General",
+    "timestamp": "2025-11-30T17:03:16.840Z"
+  },
+  {
+    "id": "9a048b63-19f1-4c95-8e50-e125cb7c81e8",
+    "senderId": "8b8bbde2-1518-4621-a89a-749679d2a862",
+    "senderName": "A",
+    "message": "asa",
+    "room": "General",
+    "timestamp": "2025-11-30T17:14:35.555Z"
+  },
+  {
+    "id": "dbcc5ff7-0714-471c-8a50-5061d03b3c93",
+    "senderId": "96afae6f-6bdb-4bf4-8af5-4673eda06739",
+    "senderName": "Da",
+    "message": "Vshd",
+    "room": "General",
+    "timestamp": "2025-11-30T17:14:55.456Z"
+  },
+  {
+    "id": "df97217d-1632-4a42-aabc-cdc098e0e6cb",
+    "senderId": "8b8bbde2-1518-4621-a89a-749679d2a862",
+    "senderName": "A",
+    "message": "sdfsdf",
+    "room": "General",
+    "timestamp": "2025-11-30T17:15:01.146Z"
+  },
+  {
+    "id": "160dcfdc-3161-45a5-a925-9d65695e908c",
+    "senderId": "4ea76fc2-857f-4d46-96d3-fb290430ab87",
+    "senderName": "sds",
+    "message": "asdasd",
+    "room": "General",
+    "timestamp": "2025-12-01T21:30:28.676Z"
+  },
+  {
+    "id": "197e0acd-2e3c-40cf-8f7b-64be0c17c7aa",
+    "senderId": "65b44c85-f582-4aa6-9de3-b2bb5c6ecfba",
+    "senderName": "Diego",
+    "message": "Hola",
+    "room": "General",
+    "timestamp": "2025-12-11T00:31:39.557Z"
+  },
+  {
+    "id": "6a5b7c37-b37f-4680-961e-845d9b0bad15",
+    "senderId": "82a61e85-46cd-4ad0-a2a3-044b548df467",
+    "senderName": "dIEGO",
+    "message": "DSFGSDFG",
+    "room": "General",
+    "timestamp": "2025-12-11T01:36:24.970Z"
+  },
+  {
+    "id": "4c72f0b8-d6b4-4554-8ae1-8199cdc97b4e",
+    "senderId": "82a61e85-46cd-4ad0-a2a3-044b548df467",
+    "senderName": "dIEGO",
+    "message": "SI",
+    "room": "General",
+    "timestamp": "2025-12-11T01:36:27.140Z"
+  },
+  {
+    "id": "3f9fe24a-a207-4cf2-b760-9e2ff0dd4ef4",
+    "senderId": "c02d89ab-2605-4e4e-9a65-23c124447c50",
+    "senderName": "Daniel",
+    "message": "hola",
+    "room": "General",
+    "timestamp": "2025-12-11T01:50:56.797Z"
+  },
+  {
+    "id": "6db0bfd4-14f4-44ab-b4d7-e96d8e461971",
+    "senderId": "97abcee8-9752-4cd5-b89d-6a25479d03b9",
+    "senderName": "Daniel",
+    "message": "Si",
+    "room": "General",
+    "timestamp": "2025-12-11T01:51:01.575Z"
+  },
+  {
+    "id": "8aadcb44-6539-486c-a20f-85ebb234dc41",
+    "senderId": "0833963d-78df-4230-84bb-e9c5ce0fa340",
+    "senderName": "Daniel",
+    "message": "Hola",
+    "room": "General",
+    "timestamp": "2025-12-11T02:02:58.864Z"
+  },
+  {
+    "id": "cb3790e2-e2c9-4f8d-a712-eaba7d61e335",
+    "senderId": "3668e1d6-7698-4d1f-9722-8c9273a80f1c",
+    "senderName": "Daniel",
+    "message": "asd",
+    "room": "General",
+    "timestamp": "2025-12-11T02:03:31.231Z"
+  },
+  {
+    "id": "a13a783f-13b0-4046-b6e6-65fabfe9afe3",
+    "senderId": "e208ffa1-43c8-41a8-a27e-8ddf16a043a1",
+    "senderName": "Diego",
+    "message": "asdasd",
+    "room": "General",
+    "timestamp": "2025-12-11T02:03:34.022Z"
+  },
+  {
+    "id": "699e988e-3305-4216-8872-629c231d2c19",
+    "senderId": "afe28b65-4565-438c-a505-da5974572359",
+    "senderName": "dANI",
+    "message": "asd",
+    "room": "General",
+    "timestamp": "2026-01-16T04:58:25.663Z"
+  },
+  {
+    "id": "d855d484-23d3-4f77-bce7-c349bbfce772",
+    "senderId": "bd5be66d-6fa9-4dbb-ab89-7a95bff20f34",
+    "senderName": "dIEGO",
+    "message": "ds",
+    "room": "General",
+    "timestamp": "2026-01-16T04:58:30.280Z"
+  },
+  {
+    "id": "c9ec2684-8a64-4f19-8a49-d0fe401b1d2e",
+    "senderId": "afe28b65-4565-438c-a505-da5974572359",
+    "senderName": "dANI",
+    "message": "asd",
+    "room": "General",
+    "timestamp": "2026-01-16T04:58:33.832Z"
+  },
+  {
+    "id": "744cf4e5-8915-4d6b-ab6d-86d10a53e897",
+    "senderId": "afe28b65-4565-438c-a505-da5974572359",
+    "senderName": "dANI",
+    "message": "asd",
+    "room": "General",
+    "timestamp": "2026-01-16T04:58:41.287Z"
+  },
+  {
+    "id": "da6b8073-d985-4d97-833c-aadf510f49d8",
+    "senderId": "bd5be66d-6fa9-4dbb-ab89-7a95bff20f34",
+    "senderName": "dIEGO",
+    "message": "asd",
+    "room": "General",
+    "timestamp": "2026-01-16T04:59:20.391Z"
+  },
+  {
+    "id": "41a0cb1c-ab78-41e7-abca-e1680697687b",
+    "senderId": "bd5be66d-6fa9-4dbb-ab89-7a95bff20f34",
+    "senderName": "dIEGO",
+    "message": "As",
+    "room": "General",
+    "timestamp": "2026-01-16T04:59:21.565Z"
+  },
+  {
+    "id": "2f58c2ba-5813-4ecb-820e-9980d757a2ac",
+    "senderId": "afe28b65-4565-438c-a505-da5974572359",
+    "senderName": "dANI",
+    "message": "QWE",
+    "room": "General",
+    "timestamp": "2026-01-16T04:59:23.911Z"
+  },
+  {
+    "id": "e0a3a43e-738e-4921-8ec4-332c2da5b032",
+    "senderId": "f1c0903e-dba6-48b0-9ffc-888b280d32e0",
+    "senderName": "dANI",
+    "message": "assd",
+    "room": "General",
+    "timestamp": "2026-01-16T05:07:48.427Z"
+  },
+  {
+    "id": "b3f5a51d-ba15-4ee3-b368-28c353afd3a1",
+    "senderId": "1bec8034-de00-4704-810a-34900dcaa7be",
+    "senderName": "Samsung",
+    "message": "Hola",
+    "room": "General",
+    "timestamp": "2026-01-18T18:34:03.176Z"
+  },
+  {
+    "id": "c53fd6cc-4a70-49e5-b6d9-f478b1b82823",
+    "senderId": "a1ef6a06-fe21-42fe-b8b9-7759246745b4",
+    "senderName": "Samsung",
+    "message": "Donde esta la caja",
+    "room": "General",
+    "timestamp": "2026-01-18T18:41:44.774Z"
+  },
+  {
+    "id": "a3b9edc4-cea7-4927-af87-63b445934bfb",
+    "senderId": "a1ef6a06-fe21-42fe-b8b9-7759246745b4",
+    "senderName": "Samsung",
+    "message": "Sie",
+    "room": "General",
+    "timestamp": "2026-01-18T18:41:54.187Z"
+  },
+  {
+    "id": "0e8aa560-1e66-4a7c-a7aa-5d1a40a33972",
+    "senderId": "c8868927-124b-4b27-99a1-210ecb726242",
+    "senderName": "DiegoS",
+    "message": "nj",
+    "room": "General",
+    "timestamp": "2026-02-07T05:07:28.416Z"
+  },
+  {
+    "id": "f967d385-fd38-458c-80cf-fff20fc31956",
+    "senderId": "61b747af-2539-4077-99bd-1b2458eb9cb4",
+    "senderName": "Diego Calderón Saurez ",
+    "message": "Soy dario",
+    "room": "General",
+    "timestamp": "2026-02-07T07:48:31.795Z"
+  },
+  {
+    "id": "9e9710bb-c820-4adf-abaf-0b6498514798",
+    "senderId": "11bbc8bf-c3ea-46d6-ab7c-846bd7bb4ca3",
+    "senderName": "Danie",
+    "message": "Bdjdjesbsbzh",
+    "room": "General",
+    "timestamp": "2026-02-11T22:59:33.479Z"
+  },
+  {
+    "id": "b9dc2793-cabd-4d9d-99ee-fa217771b12a",
+    "senderId": "11bbc8bf-c3ea-46d6-ab7c-846bd7bb4ca3",
+    "senderName": "Danie",
+    "message": "Bdjdbdidjdvx",
+    "room": "General",
+    "timestamp": "2026-02-11T22:59:39.622Z"
+  },
+  {
+    "id": "8c9da100-3695-4bda-b608-d9aead3b2e72",
+    "senderId": "11bbc8bf-c3ea-46d6-ab7c-846bd7bb4ca3",
+    "senderName": "Danie",
+    "message": "Djdjdj",
+    "room": "General",
+    "timestamp": "2026-02-11T22:59:42.504Z"
+  },
+  {
+    "id": "7a09f9a4-113c-499d-b175-8ee273e8ae4e",
+    "senderId": "11bbc8bf-c3ea-46d6-ab7c-846bd7bb4ca3",
+    "senderName": "Danie",
+    "message": "Bdidjebnd",
+    "room": "General",
+    "timestamp": "2026-02-11T22:59:44.513Z"
+  },
+  {
+    "id": "3a916cb2-1d36-49cc-a5c0-a230baca7a66",
+    "senderId": "11bbc8bf-c3ea-46d6-ab7c-846bd7bb4ca3",
+    "senderName": "Danie",
+    "message": "Si como no",
+    "room": "General",
+    "timestamp": "2026-02-11T22:59:47.444Z"
+  },
+  {
+    "id": "633bfb00-3d4e-4fa0-9eb7-a35f2e13639c",
+    "senderId": "11bbc8bf-c3ea-46d6-ab7c-846bd7bb4ca3",
+    "senderName": "Danie",
+    "message": "Jshahzvs",
+    "room": "General",
+    "timestamp": "2026-02-11T22:59:49.836Z"
+  },
+  {
+    "id": "3a65d18a-927f-486f-a212-a0f1b4ec007b",
+    "senderId": "11bbc8bf-c3ea-46d6-ab7c-846bd7bb4ca3",
+    "senderName": "Danie",
+    "message": "Debe ser asi",
+    "room": "General",
+    "timestamp": "2026-02-11T22:59:55.824Z"
+  },
+  {
+    "id": "bd13af7f-9c8d-4b10-a1e6-951d131fd901",
+    "senderId": "db3640c0-1b89-42d3-b9df-dfa35bb14878",
+    "senderName": "Danie",
+    "message": "Gff",
+    "room": "General",
+    "timestamp": "2026-02-11T23:18:25.110Z"
+  },
+  {
+    "id": "682c12bf-0f17-40a8-ae76-e03d59e614b2",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Hdhsjjsjdj",
+    "room": "General",
+    "timestamp": "2026-02-13T04:33:34.971Z"
+  },
+  {
+    "id": "d67cf1ef-1e2b-4e1d-8709-bc659f193e40",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Jzjzjw",
+    "room": "General",
+    "timestamp": "2026-02-13T04:35:51.047Z"
+  },
+  {
+    "id": "12190bcf-973e-438f-9d0d-c2e8b6053ac6",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Sifo",
+    "room": "General",
+    "timestamp": "2026-02-13T04:35:54.173Z"
+  },
+  {
+    "id": "25356b15-14d8-4ac5-bbf6-fb2faa59a8ce",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Jshshz",
+    "room": "General",
+    "timestamp": "2026-02-13T04:35:55.459Z"
+  },
+  {
+    "id": "1892e2fa-0a94-46aa-b3cc-da7aa643690d",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Ifidue",
+    "room": "General",
+    "timestamp": "2026-02-13T04:35:56.736Z"
+  },
+  {
+    "id": "d489d56b-0c5a-4470-b2fd-28689999dcee",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Dkixidje",
+    "room": "General",
+    "timestamp": "2026-02-13T04:35:58.484Z"
+  },
+  {
+    "id": "1f1df6af-54aa-4792-bdb6-41419b6bde62",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Jjsjd",
+    "room": "General",
+    "timestamp": "2026-02-13T04:36:06.037Z"
+  },
+  {
+    "id": "bb5553e7-9426-4102-a45b-5dfb80e10817",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Jdjdjbdbdb djd d d d d h f. F. Uff si tú te el ir si te yo ir",
+    "room": "General",
+    "timestamp": "2026-02-13T04:36:21.451Z"
+  },
+  {
+    "id": "24178642-7bc1-4564-89ba-0993a37cc0c8",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Ndndjdkdd",
+    "room": "General",
+    "timestamp": "2026-02-13T04:36:24.145Z"
+  },
+  {
+    "id": "0950eabf-fcb5-432c-a612-5913a5492538",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Jxjdjdud",
+    "room": "General",
+    "timestamp": "2026-02-13T04:36:25.480Z"
+  },
+  {
+    "id": "39b07a12-67f5-4de1-97ef-44903cd55a37",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Fjdnd",
+    "room": "General",
+    "timestamp": "2026-02-13T04:36:26.156Z"
+  },
+  {
+    "id": "2dd180fd-bfb8-4d5f-95a9-520db4a0055b",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Djdmd",
+    "room": "General",
+    "timestamp": "2026-02-13T04:36:26.795Z"
+  },
+  {
+    "id": "21947cc6-fe36-420b-becb-b622988e0f39",
+    "senderId": "4948fb74-2df1-443c-b469-065325b050cc",
+    "senderName": "Diego",
+    "message": "Djdmd",
+    "room": "General",
+    "timestamp": "2026-02-13T04:36:27.442Z"
+  },
+  {
+    "id": "0b43a62c-9e00-41c6-8019-95bd9fe2ad67",
+    "senderId": "c2bef91c-67d2-4468-93cf-f0bc6a81b863",
+    "senderName": "Tel",
+    "message": "Djd",
+    "room": "General",
+    "timestamp": "2026-02-21T05:15:14.657Z"
+  },
+  {
+    "id": "84f24cf4-57b4-4569-9109-7084868d5c77",
+    "senderId": "cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "senderName": "Desktop",
+    "message": "ijjijm",
+    "room": "General",
+    "timestamp": "2026-02-21T05:19:28.484Z"
+  },
+  {
+    "id": "874bbf55-38f2-4cec-bc4f-2fa848e29950",
+    "senderId": "cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "senderName": "Desktop",
+    "message": "kljoikl",
+    "room": "General",
+    "timestamp": "2026-02-21T05:19:33.993Z"
+  },
+  {
+    "id": "5d5ea3d4-bc6b-4e53-acab-2f0cf88ff37a",
+    "senderId": "cd619013-46ef-4533-8eb7-b008bfcb9b0e",
+    "senderName": "Desktop",
+    "message": "oljl",
+    "room": "General",
+    "timestamp": "2026-02-21T05:19:35.459Z"
+  }
+]

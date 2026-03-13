@@ -1,0 +1,165 @@
+.real-time-notifications {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    padding: 12px;
+    z-index: 10002;
+    min-width: 300px;
+    max-width: 400px;
+    animation: slideIn 0.3s ease-out;
+}
+
+.notification-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+.header-icon {
+    color: #0078d4;
+    animation: rotate 2s linear infinite;
+}
+
+.notification-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    animation: fadeIn 0.3s ease-out;
+}
+
+.notification-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.notification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-message {
+    font-size: 13px;
+    color: #333;
+    font-weight: 500;
+    margin-bottom: 2px;
+    word-break: break-word;
+}
+
+.notification-time {
+    font-size: 11px;
+    color: #666;
+}
+
+/* Icon colors */
+.upload-icon {
+    color: #28a745;
+    flex-shrink: 0;
+}
+
+.delete-icon {
+    color: #dc3545;
+    flex-shrink: 0;
+}
+
+.create-icon {
+    color: #0078d4;
+    flex-shrink: 0;
+}
+
+.copy-icon {
+    color: #6f42c1;
+    flex-shrink: 0;
+}
+
+.move-icon {
+    color: #fd7e14;
+    flex-shrink: 0;
+}
+
+.default-icon {
+    color: #6c757d;
+    flex-shrink: 0;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .real-time-notifications {
+        top: 10px;
+        left: 10px;
+        right: 10px;
+        min-width: auto;
+        max-width: none;
+    }
+    
+    .notification-message {
+        font-size: 12px;
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .real-time-notifications {
+        background: rgba(30, 30, 30, 0.95) !important;
+    }
+    
+    .notification-header {
+        color: #fff !important;
+        border-bottom-color: rgba(255, 255, 255, 0.1);
+    }
+    
+    .notification-message {
+        color: #fff !important;
+    }
+    
+    .notification-time {
+        color: #ccc !important;
+    }
+    
+    .notification-item {
+        border-bottom-color: rgba(255, 255, 255, 0.05);
+    }
+}

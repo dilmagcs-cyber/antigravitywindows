@@ -1,0 +1,26 @@
+[
+  {
+    "id": "aa96c876-935d-42f7-83ad-128f99adfe94",
+    "senderId": "5069965b-3919-41e2-9366-d20d97cdb13e",
+    "senderName": "DAS",
+    "message": "Hola",
+    "room": "5069965b-3919-41e2-9366-d20d97cdb13e_82be8dc8-568b-4d56-a277-c0a6ac917e05",
+    "timestamp": "2025-12-18T01:57:49.665Z"
+  },
+  {
+    "id": "f9807e37-0871-4e4e-85e3-999a5b6686a5",
+    "senderId": "82be8dc8-568b-4d56-a277-c0a6ac917e05",
+    "senderName": "Diegosa",
+    "message": "Todo bien{",
+    "room": "5069965b-3919-41e2-9366-d20d97cdb13e_82be8dc8-568b-4d56-a277-c0a6ac917e05",
+    "timestamp": "2025-12-18T01:57:56.620Z"
+  },
+  {
+    "id": "1e35b511-a259-4907-b3eb-9f9849881c90",
+    "senderId": "5069965b-3919-41e2-9366-d20d97cdb13e",
+    "senderName": "DAS",
+    "message": "ewrtert",
+    "room": "5069965b-3919-41e2-9366-d20d97cdb13e_82be8dc8-568b-4d56-a277-c0a6ac917e05",
+    "timestamp": "2025-12-18T02:04:05.910Z"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "f15e9f58-705a-4f14-a172-5fe618652765",
+    "senderId": "1bec8034-de00-4704-810a-34900dcaa7be",
+    "senderName": "Samsung",
+    "message": "Pasar data",
+    "room": "004ac097-0f5b-4ae0-8ef7-4938b8dc8a98_1bec8034-de00-4704-810a-34900dcaa7be",
+    "timestamp": "2026-01-18T18:34:13.667Z"
+  },
+  {
+    "id": "7f1886cf-e6cf-48e9-94fe-3145aa902862",
+    "senderId": "1bec8034-de00-4704-810a-34900dcaa7be",
+    "senderName": "Samsung",
+    "message": "Cual",
+    "room": "004ac097-0f5b-4ae0-8ef7-4938b8dc8a98_1bec8034-de00-4704-810a-34900dcaa7be",
+    "timestamp": "2026-01-18T18:34:29.610Z"
+  },
+  {
+    "id": "b5ac5930-05d2-46d0-9667-3e12b75d48f2",
+    "senderId": "004ac097-0f5b-4ae0-8ef7-4938b8dc8a98",
+    "senderName": "Diego",
+    "message": "is",
+    "room": "004ac097-0f5b-4ae0-8ef7-4938b8dc8a98_1bec8034-de00-4704-810a-34900dcaa7be",
+    "timestamp": "2026-01-18T18:34:35.371Z"
+  }
+]

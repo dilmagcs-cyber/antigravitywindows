@@ -1,0 +1,139 @@
+.floating-taskbar {
+    position: fixed;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(20px) saturate(125%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 8px 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    z-index: 2000; /* Above all windows */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    animation: slideIn 0.3s ease-out;
+    min-width: 60px;
+}
+
+.floating-taskbar-icon {
+    width: 44px;
+    height: 44px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #fff;
+    position: relative;
+}
+
+.floating-taskbar-icon:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: scale(1.05);
+}
+
+.floating-taskbar-icon.active-app {
+    background: rgba(0, 120, 212, 0.3);
+    border: 2px solid rgba(0, 120, 212, 0.6);
+}
+
+.floating-taskbar-icon.active-app:hover {
+    background: rgba(0, 120, 212, 0.4);
+}
+
+/* Start button special styling */
+.floating-taskbar-icon:first-child {
+    background: linear-gradient(135deg, #0078d4, #005a9e);
+}
+
+.floating-taskbar-icon:first-child:hover {
+    background: linear-gradient(135deg, #106ebe, #004578);
+    transform: scale(1.1);
+}
+
+/* Collapse button */
+.floating-taskbar-icon.collapse-btn {
+    background: rgba(255, 255, 255, 0.1);
+    margin-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.floating-taskbar-icon.collapse-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Task view icon smaller version */
+.task-view-icon-small {
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(45deg, transparent 40%, rgba(255, 255, 255, 0.8) 50%, transparent 60%),
+                linear-gradient(-45deg, transparent 40%, rgba(255, 255, 255, 0.8) 50%, transparent 60%);
+    border-radius: 4px;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        transform: translateY(-50%) translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(-50%) translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .floating-taskbar {
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        flex-direction: row;
+        padding: 4px 8px;
+        min-width: auto;
+        width: auto;
+        max-width: calc(100vw - 40px);
+        overflow-x: auto;
+    }
+    
+    .floating-taskbar-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+    }
+    
+    .floating-taskbar-icon.collapse-btn {
+        margin-top: 0;
+        margin-left: 8px;
+        border-top: none;
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+    }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+    .floating-taskbar {
+        background: rgba(20, 20, 20, 0.95);
+        border-color: rgba(255, 255, 255, 0.2);
+    }
+    
+    .floating-taskbar-icon {
+        background: rgba(255, 255, 255, 0.08);
+    }
+    
+    .floating-taskbar-icon:hover {
+        background: rgba(255, 255, 255, 0.15);
+    }
+}
+
+/* Hide on mobile if not needed */
+@media (max-width: 480px) {
+    .floating-taskbar {
+        display: none;
+    }
+}

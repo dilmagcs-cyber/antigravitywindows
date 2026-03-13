@@ -1,0 +1,74 @@
+[
+  {
+    "id": "b995cef8-8228-4ca1-aaf5-809b9255e990",
+    "senderId": "76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "senderName": "Tel",
+    "message": "Ff",
+    "room": "434fb073-e1a4-46f1-8b3d-6c2ee0bb6389_76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "timestamp": "2026-02-21T04:27:07.705Z"
+  },
+  {
+    "id": "9c21d399-7364-4b13-824e-faaa47c6d798",
+    "senderId": "76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "senderName": "Tel",
+    "message": "Como",
+    "room": "434fb073-e1a4-46f1-8b3d-6c2ee0bb6389_76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "timestamp": "2026-02-21T04:27:12.955Z"
+  },
+  {
+    "id": "51fc4528-04c8-4756-bae0-d30b5b6bdc81",
+    "senderId": "76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "senderName": "Tel",
+    "message": "Es",
+    "room": "434fb073-e1a4-46f1-8b3d-6c2ee0bb6389_76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "timestamp": "2026-02-21T04:27:14.315Z"
+  },
+  {
+    "id": "ff82d30e-4009-4830-87a6-763ad1892fd4",
+    "senderId": "76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "senderName": "Tel",
+    "message": "La casa",
+    "room": "434fb073-e1a4-46f1-8b3d-6c2ee0bb6389_76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "timestamp": "2026-02-21T04:27:17.548Z"
+  },
+  {
+    "id": "6d28634a-379b-4dee-bcb0-8ee73e528ead",
+    "senderId": "76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "senderName": "Tel",
+    "message": "De",
+    "room": "434fb073-e1a4-46f1-8b3d-6c2ee0bb6389_76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "timestamp": "2026-02-21T04:27:21.571Z"
+  },
+  {
+    "id": "6bd56185-ab95-458c-9d9a-0b9d2ae3290b",
+    "senderId": "76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "senderName": "Tel",
+    "message": "Mand",
+    "room": "434fb073-e1a4-46f1-8b3d-6c2ee0bb6389_76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "timestamp": "2026-02-21T04:27:26.085Z"
+  },
+  {
+    "id": "83011179-8dcb-4531-8647-65f4899e3357",
+    "senderId": "76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "senderName": "Tel",
+    "message": "Udjd",
+    "room": "434fb073-e1a4-46f1-8b3d-6c2ee0bb6389_76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "timestamp": "2026-02-21T04:27:28.665Z"
+  },
+  {
+    "id": "5827c784-71d5-48f8-b230-c11bc2a7c0cf",
+    "senderId": "76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "senderName": "Tel",
+    "message": "Hgg",
+    "room": "434fb073-e1a4-46f1-8b3d-6c2ee0bb6389_76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "timestamp": "2026-02-21T04:27:36.846Z"
+  },
+  {
+    "id": "c8116d07-a19f-424a-b659-26c1b9a0a3a5",
+    "senderId": "434fb073-e1a4-46f1-8b3d-6c2ee0bb6389",
+    "senderName": "Tab",
+    "message": "Jaja",
+    "room": "434fb073-e1a4-46f1-8b3d-6c2ee0bb6389_76efe10c-7754-48ec-83b1-b87da4a181e8",
+    "timestamp": "2026-02-21T04:27:42.242Z"
+  }
+]
